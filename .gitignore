@@ -1,3 +1,29 @@
+### Eclipse ###
+.settings/
+.classpath
+.project
+.metadata/
+bin/
+
+### VS Code ###
+.vscode/
+
+### Java/Gradle ###
+build/
+.gradle/
+target/
+*.class
+
+### Node/React ###
+node_modules/
+dist/
+.env
+.eslintcache
+
+### OS ###
+.DS_Store
+Thumbs.db
+
 HELP.md
 .gradle
 build/
@@ -35,3 +61,6 @@ out/
 
 ### VS Code ###
 .vscode/
+
+# Local database configuration
+/src/main/resources/application.properties
