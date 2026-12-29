@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.cloud.product.mapper.ProductMapper">
+    <select id="selectProduct" resultType="ProductDto">
+        SELECT num, name, price, amount
+        FROM product
+        ORDER BY num ASC
+    </select>
+
+    <insert id="insertProduct" parameterType="ProductDto"
+            useGeneratedKeys="true" keyProperty="num">
+        INSERT INTO product (name, price, amount)
+        VALUES (#{name}, #{price}, #{amount})
+    </insert>
+
+    <update id="updateProduct" parameterType="ProductDto">
+        UPDATE product
+        SET name = #{name}, price = #{price}, amount = #{amount}
+        WHERE num = #{num}
+    </update>
+
+    <delete id="deleteProduct" parameterType="int">
+    <![CDATA[
+        DELETE FROM product WHERE num = #{num}
+        ]]>
+    </delete>
+    
+    <select id="selectProductDetail" parameterType="int" resultType="ProductDto">
+    <![CDATA[
+        SELECT num, name, price, amount
+    FROM product
+    WHERE num = #{num}
+    ]]>
+
+	</select>
+</mapper>
