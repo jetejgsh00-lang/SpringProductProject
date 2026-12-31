@@ -1,47 +1,39 @@
-### Eclipse ###
+### Eclipse / STS ###
 .settings/
 .classpath
 .project
 .metadata/
-bin/
-
-### VS Code ###
-.vscode/
-
-### Java/Gradle ###
-build/
-.gradle/
-target/
-*.class
-
-### Node/React ###
-node_modules/
-dist/
-.env
-.eslintcache
-
-### OS ###
-.DS_Store
-Thumbs.db
-
-HELP.md
-.gradle
-build/
-!gradle/wrapper/gradle-wrapper.jar
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### STS ###
 .apt_generated
-.classpath
 .factorypath
-.project
-.settings
 .springBeans
 .sts4-cache
 bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
+
+### VS Code ###
+.vscode/
+
+### Java / Gradle ###
+HELP.md
+.gradle/
+build/
+target/
+*.class
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### Node / React ###
+node_modules/
+dist/
+.eslintcache
+
+### OS ###
+.DS_Store
+Thumbs.db
 
 ### IntelliJ IDEA ###
 .idea
@@ -59,8 +51,16 @@ out/
 /nbdist/
 /.nb-gradle/
 
-### VS Code ###
-.vscode/
-
-# Local database configuration
+### Local configuration ###
 /src/main/resources/application.properties
+/src/main/resources/application-local.*
+.env
+.env.*
+!.env.example
+
+### AWS / local keys ###
+.aws/
+*.pem
+*.ppk
+*.p12
+*.jks
